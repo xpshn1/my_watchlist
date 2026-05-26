@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Director Spotlights · Film Collection Additions</title>
+<style>
+:root {
+  --bg:#080807; --panel:#12120f; --panel2:#1a1714; --ink:#f6f0e8; --soft:#c7baab; --muted:#978c80;
+  --line:rgba(246,240,232,.14); --gold:#d8a84e; --rust:#9b4034; --olive:#7b8465; --blue:#456f86;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Segoe UI,Arial,sans-serif;line-height:1.45}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025),rgba(255,255,255,.025) 1px,transparent 1px,transparent 5px);opacity:.42;mix-blend-mode:screen}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit}
+.hero{min-height:78vh;display:grid;grid-template-columns:minmax(300px,.82fr) minmax(320px,1fr);gap:28px;align-items:end;padding:42px clamp(18px,4vw,52px) 28px;border-bottom:1px solid var(--line);background:linear-gradient(115deg,#080807 0%,#100d0a 47%,#2a1712 100%)}
+.hero-copy{padding-bottom:28px;position:relative;z-index:2}
+.eyebrow,.overline{color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:800}
+h1{font-size:clamp(46px,8vw,108px);line-height:.88;margin:14px 0 0;letter-spacing:0;max-width:860px}
+.hero p{color:var(--soft);font-size:18px;max-width:760px;margin:22px 0 0}
+.hero-wall{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;align-self:stretch;max-height:72vh;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 100%)}
+.hero-wall img{width:100%;height:100%;min-height:150px;object-fit:cover;border-radius:4px;filter:saturate(.9) contrast(1.05);box-shadow:0 18px 55px rgba(0,0,0,.36)}
+.hero-wall img:nth-child(2n){transform:translateY(28px)}.hero-wall img:nth-child(3n){transform:translateY(-18px)}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.stat{border:1px solid var(--line);background:rgba(18,18,15,.76);border-radius:8px;padding:12px 14px;min-width:135px;backdrop-filter:blur(8px)}.stat b{display:block;color:var(--gold);font-size:25px}.stat span{color:var(--muted);font-size:13px}
+.wrap{max-width:1360px;margin:0 auto;padding:30px clamp(14px,3vw,38px) 74px}
+.section-title{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:40px 0 18px}h2{font-size:clamp(28px,4vw,48px);line-height:.96;margin:8px 0 0}.section-title p{color:var(--soft);max-width:640px;margin:0}
+.watch-next{padding-top:10px}.watch-toolbar{display:flex;gap:10px;justify-content:flex-end;margin:-4px 0 14px}.watch-toolbar button{border:1px solid var(--line);background:#171511;color:var(--ink);border-radius:6px;padding:9px 12px;cursor:pointer}.watch-toolbar button:hover{border-color:rgba(216,168,78,.62)}
+.watch-grid{display:grid;grid-template-columns:repeat(7,minmax(120px,1fr));gap:12px}.watch-card{border:1px solid var(--line);background:linear-gradient(180deg,#15120f,#0c0b0a);border-radius:8px;overflow:hidden;min-width:0}.watch-card.is-primary{border-color:rgba(216,168,78,.5)}
+.poster{display:block;aspect-ratio:2/3;background:#241711;overflow:hidden}.poster img{width:100%;height:100%;object-fit:cover;display:block}.watch-body{padding:10px}.watch-body h3{font-size:15px;line-height:1.08;margin:8px 0 5px;letter-spacing:0}.watch-body p{color:var(--soft);font-size:12px;margin:0}.watch-body small{display:block;color:var(--muted);font-size:11px;margin-top:8px;min-height:45px}.pill{display:inline-flex;color:#140d05;background:var(--gold);font-size:11px;font-weight:800;border-radius:4px;padding:3px 6px}.status-label{display:grid;gap:5px;margin-top:10px;color:var(--muted);font-size:11px}.status-label select{width:100%;background:#0d0c0b;color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:6px}
+.director-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.director-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.92fr);border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.018));border-radius:8px;overflow:hidden}.director-copy{padding:22px}.director-copy h3{font-size:clamp(27px,3vw,43px);line-height:.98;margin:11px 0 10px;letter-spacing:0}.subtitle{font-size:17px;color:#e7d7c3;margin:0 0 12px}.director-copy p{color:var(--soft)}.folder{border-top:1px solid var(--line);padding-top:13px;margin-top:17px;font-size:13px;color:var(--muted)!important}
+.poster-mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#030303;min-height:400px}.tile{position:relative;overflow:hidden;background:#130f0c}.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s ease}.tile:hover img{transform:scale(1.04)}.tile span{position:absolute;inset:auto 0 0 0;padding:48px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.88));font-size:13px}.tile b{display:block}.tile em{display:block;color:#d6c8b8;font-style:normal}
+details{grid-column:1/-1;border-top:1px solid var(--line);background:rgba(0,0,0,.2)}summary{cursor:pointer;padding:14px 20px;color:var(--gold);font-weight:800}.film-list{list-style:none;margin:0;padding:0 20px 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}.film-list li{display:grid;grid-template-columns:50px 1fr;gap:10px;border-top:1px solid var(--line);padding:10px 0}.mini-poster{aspect-ratio:2/3;background:#211812;display:block;overflow:hidden;border-radius:4px}.mini-poster img{width:100%;height:100%;object-fit:cover;display:block}.film-list a{font-weight:800}.film-list a span{color:var(--muted);font-weight:500}.film-list small{display:block;color:var(--muted);margin-top:4px}
+.single-grid,.owned-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:12px}.single-card,.owned-card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#11100e}.single-card img,.owned-card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}.single-card span,.owned-card span{display:block;padding:10px}.single-card b,.owned-card b{display:block;font-size:14px}.single-card em,.owned-card em{display:block;color:var(--muted);font-style:normal;font-size:12px;margin-top:3px}
+.footer-note{margin-top:34px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}
+[contenteditable='true']{outline:1px solid transparent;border-radius:4px}[contenteditable='true']:focus{outline-color:rgba(216,168,78,.72);background:rgba(216,168,78,.08)}
+@media(max-width:1120px){.hero{grid-template-columns:1fr;min-height:auto}.hero-wall{grid-template-columns:repeat(6,1fr);max-height:360px;mask-image:linear-gradient(180deg,#000,rgba(0,0,0,.5))}.watch-grid{grid-template-columns:repeat(4,minmax(120px,1fr))}.director-grid{grid-template-columns:1fr}}
+@media(max-width:720px){.hero{padding:28px 14px 20px}.hero-wall{grid-template-columns:repeat(3,1fr)}.section-title{display:block}.section-title p{margin-top:8px}.watch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.director-card{grid-template-columns:1fr}.poster-mosaic{min-height:auto}.tile{aspect-ratio:2/3}.film-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class='hero'>
+  <div class='hero-copy'>
+    <span class='eyebrow'>D:\FILMS / director-first acquisition map</span>
+    <h1>Build the next shelves with intent.</h1>
+    <p>A poster-backed guide for what to watch from your own drive now, then what director pockets to add next.</p>
+    <div class='stats'>
+      <div class='stat'><b>14</b><span>watch next</span></div>
+      <div class='stat'><b>18</b><span>director spotlights</span></div>
+      <div class='stat'><b>106</b><span>additions</span></div>
+      <div class='stat'><b>11</b><span>already owned</span></div>
+    </div>
+  </div>
+  <div class='hero-wall' aria-hidden='true'><img src='film-collection-posters/taste-of-cherry-1997-c2a7e6bd.jpg' alt='Taste Of Cherry poster'><img src='film-collection-posters/satantango-1994-43679bed.jpg' alt='Satantango poster'><img src='film-collection-posters/persona-1966-fe9752e6.jpg' alt='Persona poster'><img src='film-collection-posters/a-woman-under-the-influence-1974-3cf77e82.jpg' alt='A Woman Under the Influence poster'><img src='film-collection-posters/secret-sunshine-2007-998ece1c.jpg' alt='Secret Sunshine poster'><img src='film-collection-posters/the-white-ribbon-2009-f842a169.jpg' alt='The White Ribbon poster'><img src='film-collection-posters/the-handmaiden-2016-c19504ca.jpg' alt='The Handmaiden poster'><img src='film-collection-posters/in-the-mood-for-love-2000-a6c34fa7.jpg' alt='In the Mood for Love poster'><img src='film-collection-posters/seven-samurai-1954-aa352ad5.jpg' alt='Seven Samurai poster'><img src='film-collection-posters/8-and-a-half-1963-cea5dec4.jpg' alt='8 and a Half poster'><img src='film-collection-posters/raging-bull-1980-371dab0b.jpg' alt='Raging Bull poster'><img src='film-collection-posters/amadeus-1984-ba51e65f.jpg' alt='Amadeus poster'><img src='film-collection-posters/the-tree-of-life-2011-e6fd815d.jpg' alt='The Tree of Life poster'><img src='film-collection-posters/stroszek-1977-4cc9dd91.jpg' alt='Stroszek poster'><img src='film-collection-posters/where-is-the-friend-s-house-1987-c87957f0.jpg' alt='Where Is the Friend&#x27;s House? poster'><img src='film-collection-posters/close-up-1990-42bb768d.jpg' alt='Close-Up poster'><img src='film-collection-posters/the-bad-sleep-well-1960-bacbc8b2.jpg' alt='The Bad Sleep Well poster'><img src='film-collection-posters/high-and-low-1963-0cad6ac6.jpg' alt='High and Low poster'></div>
+</header>
+<main class='wrap'>
+  
+<section class='watch-next' id='watch-next'>
+  <div class='section-title'>
+    <div><span class='eyebrow'>from your current library</span><h2>Watch Next</h2></div>
+    <p>14 films already sitting inside D:\FILMS, ordered as a first pass from the taste signals in your seen folder.</p>
+  </div>
+  <div class='watch-toolbar'>
+    <button type='button' id='resetWatch'>Reset queue</button>
+    <button type='button' id='addWatch'>Add title</button>
+  </div>
+  <div class='watch-grid' id='watchGrid'>
+    
+      <article class='watch-card is-primary' data-watch-index='0'>
+        <a class='poster' href='https://letterboxd.com/film/taste-of-cherry/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/taste-of-cherry-1997-c2a7e6bd.jpg' alt='Taste Of Cherry poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W1</div>
+          <h3 contenteditable='true' data-field='title'>Taste Of Cherry</h3>
+          <p><span contenteditable='true' data-field='director'>Abbas Kiarostami</span> · <span contenteditable='true' data-field='year'>1997</span></p>
+          <small>Existential, minimal, and exactly aligned with the slow moral cinema side of the collection.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card is-primary' data-watch-index='1'>
+        <a class='poster' href='https://letterboxd.com/film/satantango/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/satantango-1994-43679bed.jpg' alt='Satantango poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W1</div>
+          <h3 contenteditable='true' data-field='title'>Satantango</h3>
+          <p><span contenteditable='true' data-field='director'>Bela Tarr</span> · <span contenteditable='true' data-field='year'>1994</span></p>
+          <small>The serious long-watch in the collection; save for the right mood, but keep it visible.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card is-primary' data-watch-index='2'>
+        <a class='poster' href='https://letterboxd.com/film/persona/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/persona-1966-fe9752e6.jpg' alt='Persona poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W1</div>
+          <h3 contenteditable='true' data-field='title'>Persona</h3>
+          <p><span contenteditable='true' data-field='director'>Ingmar Bergman</span> · <span contenteditable='true' data-field='year'>1966</span></p>
+          <small>Best immediate bridge from your Lynch/Bergman/psychological taste into the unseen collection.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card is-primary' data-watch-index='3'>
+        <a class='poster' href='https://letterboxd.com/film/a-woman-under-the-influence/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/a-woman-under-the-influence-1974-3cf77e82.jpg' alt='A Woman Under the Influence poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W1</div>
+          <h3 contenteditable='true' data-field='title'>A Woman Under the Influence</h3>
+          <p><span contenteditable='true' data-field='director'>John Cassavetes</span> · <span contenteditable='true' data-field='year'>1974</span></p>
+          <small>Emotionally raw and actor-driven; the best counterweight to the highly formal films.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card is-primary' data-watch-index='4'>
+        <a class='poster' href='https://letterboxd.com/film/secret-sunshine/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/secret-sunshine-2007-998ece1c.jpg' alt='Secret Sunshine poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W1</div>
+          <h3 contenteditable='true' data-field='title'>Secret Sunshine</h3>
+          <p><span contenteditable='true' data-field='director'>Lee Chang-dong</span> · <span contenteditable='true' data-field='year'>2007</span></p>
+          <small>One of the strongest unseen films you already have; grief, faith, and moral rupture.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card is-primary' data-watch-index='5'>
+        <a class='poster' href='https://letterboxd.com/film/the-white-ribbon/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-white-ribbon-2009-f842a169.jpg' alt='The White Ribbon poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W1</div>
+          <h3 contenteditable='true' data-field='title'>The White Ribbon</h3>
+          <p><span contenteditable='true' data-field='director'>Michael Haneke</span> · <span contenteditable='true' data-field='year'>2009</span></p>
+          <small>Cold moral dread; matches your interest in Haneke, Zone of Interest, and severe cinema.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card is-primary' data-watch-index='6'>
+        <a class='poster' href='https://letterboxd.com/film/the-handmaiden/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-handmaiden-2016-c19504ca.jpg' alt='The Handmaiden poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W1</div>
+          <h3 contenteditable='true' data-field='title'>The Handmaiden</h3>
+          <p><span contenteditable='true' data-field='director'>Park Chan-wook</span> · <span contenteditable='true' data-field='year'>2016</span></p>
+          <small>A strong next watch for your twisty, sensual, cruel, formally controlled lane.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card is-primary' data-watch-index='7'>
+        <a class='poster' href='https://letterboxd.com/film/in-the-mood-for-love/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/in-the-mood-for-love-2000-a6c34fa7.jpg' alt='In the Mood for Love poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W1</div>
+          <h3 contenteditable='true' data-field='title'>In the Mood for Love</h3>
+          <p><span contenteditable='true' data-field='director'>Wong Kar-wai</span> · <span contenteditable='true' data-field='year'>2000</span></p>
+          <small>You have Fallen Angels in seen; this is the controlled, aching Wong anchor.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card' data-watch-index='8'>
+        <a class='poster' href='https://letterboxd.com/film/seven-samurai/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/seven-samurai-1954-aa352ad5.jpg' alt='Seven Samurai poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W2</div>
+          <h3 contenteditable='true' data-field='title'>Seven Samurai</h3>
+          <p><span contenteditable='true' data-field='director'>Akira Kurosawa</span> · <span contenteditable='true' data-field='year'>1954</span></p>
+          <small>The big classical-cinema pillar in your current library.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card' data-watch-index='9'>
+        <a class='poster' href='https://letterboxd.com/film/8-half/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/8-and-a-half-1963-cea5dec4.jpg' alt='8 and a Half poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W2</div>
+          <h3 contenteditable='true' data-field='title'>8 and a Half</h3>
+          <p><span contenteditable='true' data-field='director'>Federico Fellini</span> · <span contenteditable='true' data-field='year'>1963</span></p>
+          <small>The central Fellini title and a key meta-cinema work already sitting in the folder.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card' data-watch-index='10'>
+        <a class='poster' href='https://letterboxd.com/film/raging-bull/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/raging-bull-1980-371dab0b.jpg' alt='Raging Bull poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W2</div>
+          <h3 contenteditable='true' data-field='title'>Raging Bull</h3>
+          <p><span contenteditable='true' data-field='director'>Martin Scorsese</span> · <span contenteditable='true' data-field='year'>1980</span></p>
+          <small>Your Scorsese/After Hours/Mean Streets lane needs this watched, not just stored.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card' data-watch-index='11'>
+        <a class='poster' href='https://letterboxd.com/film/amadeus/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/amadeus-1984-ba51e65f.jpg' alt='Amadeus poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W2</div>
+          <h3 contenteditable='true' data-field='title'>Amadeus</h3>
+          <p><span contenteditable='true' data-field='director'>Milos Forman</span> · <span contenteditable='true' data-field='year'>1984</span></p>
+          <small>A generous, theatrical change of pace without leaving auteur craft behind.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card' data-watch-index='12'>
+        <a class='poster' href='https://letterboxd.com/film/the-tree-of-life-2011/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-tree-of-life-2011-e6fd815d.jpg' alt='The Tree of Life poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W2</div>
+          <h3 contenteditable='true' data-field='title'>The Tree of Life</h3>
+          <p><span contenteditable='true' data-field='director'>Terrence Malick</span> · <span contenteditable='true' data-field='year'>2011</span></p>
+          <small>Spiritual and cosmic; connects 2001, Under the Skin, and your abstract side.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+      <article class='watch-card' data-watch-index='13'>
+        <a class='poster' href='https://letterboxd.com/film/stroszek/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/stroszek-1977-4cc9dd91.jpg' alt='Stroszek poster'></a>
+        <div class='watch-body'>
+          <div class='pill'>W2</div>
+          <h3 contenteditable='true' data-field='title'>Stroszek</h3>
+          <p><span contenteditable='true' data-field='director'>Werner Herzog</span> · <span contenteditable='true' data-field='year'>1977</span></p>
+          <small>The Herzog fiction pick after the documentaries you have already watched.</small>
+          <label class='status-label'><span>Status</span><select data-field='status'><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+        </div>
+      </article>
+  </div>
+</section>
+  <section>
+    <div class='section-title'>
+      <div><span class='eyebrow'>director spotlights</span><h2>Add Next</h2></div>
+      <p>Sorted around directors and lanes so the collection grows as shelves, not scattered titles.</p>
+    </div>
+    <div class='director-grid'>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>7 films · 4 priority one</div>
+        <h3>Satyajit Ray</h3>
+        <p class='subtitle'>Indian humanism as a foundation shelf</p>
+        <p>Build the Ray spine as a coherent run rather than isolated Indian-cinema titles.</p>
+        <p class='folder'>Folder: Satyajit Ray</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/film/pather-panchali/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/pather-panchali-1955-87da6306.jpg' alt='Pather Panchali poster'>
+            <span><b>Pather Panchali</b><em>1955</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/aparajito/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/aparajito-1956-424ca91f.jpg' alt='Aparajito poster'>
+            <span><b>Aparajito</b><em>1956</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/the-music-room/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/the-music-room-1958-b667bbd6.jpg' alt='The Music Room poster'>
+            <span><b>The Music Room</b><em>1958</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/apur-sansar/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/apur-sansar-1959-52d7c87f.jpg' alt='Apur Sansar poster'>
+            <span><b>Apur Sansar</b><em>1959</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/pather-panchali/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/pather-panchali-1955-87da6306.jpg' alt='Pather Panchali poster'></a>
+        <div><a href='https://letterboxd.com/film/pather-panchali/' target='_blank' rel='noopener noreferrer'>Pather Panchali <span>(1955)</span></a><small>Start the Apu Trilogy; foundational humanist cinema and a major missing pillar for your Indian cinema lane.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/aparajito/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/aparajito-1956-424ca91f.jpg' alt='Aparajito poster'></a>
+        <div><a href='https://letterboxd.com/film/aparajito/' target='_blank' rel='noopener noreferrer'>Aparajito <span>(1956)</span></a><small>Second Apu film; add with Pather Panchali and Apur Sansar as one coherent director block.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/the-music-room/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-music-room-1958-b667bbd6.jpg' alt='The Music Room poster'></a>
+        <div><a href='https://letterboxd.com/film/the-music-room/' target='_blank' rel='noopener noreferrer'>The Music Room <span>(1958)</span></a><small>Essential Ray outside the Apu Trilogy; aristocratic decline, music, and visual restraint.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/apur-sansar/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/apur-sansar-1959-52d7c87f.jpg' alt='Apur Sansar poster'></a>
+        <div><a href='https://letterboxd.com/film/apur-sansar/' target='_blank' rel='noopener noreferrer'>Apur Sansar <span>(1959)</span></a><small>Completes the Apu Trilogy; this should be a core collection set, not a one-off.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/the-big-city/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-big-city-1963-03e336c1.jpg' alt='The Big City poster'></a>
+        <div><a href='https://letterboxd.com/film/the-big-city/' target='_blank' rel='noopener noreferrer'>The Big City <span>(1963)</span></a><small>One of the most approachable major Ray additions after the Apu Trilogy.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/the-hero-1966/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-hero-1966-0f647be0.jpg' alt='The Hero poster'></a>
+        <div><a href='https://letterboxd.com/film/the-hero-1966/' target='_blank' rel='noopener noreferrer'>The Hero <span>(1966)</span></a><small>Ray in introspective celebrity/modernity mode; good once the core Ray set is started.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/the-adversary/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-adversary-1970-c099c4e7.jpg' alt='The Adversary poster'></a>
+        <div><a href='https://letterboxd.com/film/the-adversary/' target='_blank' rel='noopener noreferrer'>The Adversary <span>(1970)</span></a><small>Adds Ray&#x27;s Calcutta trilogy/social modernity side.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>5 films · 3 priority one</div>
+        <h3>Paul Thomas Anderson</h3>
+        <p class='subtitle'>American obsession, comedy, and control</p>
+        <p>Your response to Punch-Drunk Love makes PTA one of the most obvious diary-informed gaps.</p>
+        <p class='folder'>Folder: Paul Thomas Anderson</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Magnolia%201999' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/magnolia-1999-0f26bf98.jpg' alt='Magnolia poster'>
+            <span><b>Magnolia</b><em>1999</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/There%20Will%20Be%20Blood%202007' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/there-will-be-blood-2007-efca509d.jpg' alt='There Will Be Blood poster'>
+            <span><b>There Will Be Blood</b><em>2007</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/The%20Master%202012' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/the-master-2012-1721d517.jpg' alt='The Master poster'>
+            <span><b>The Master</b><em>2012</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Boogie%20Nights%201997' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/boogie-nights-1997-95cc1421.jpg' alt='Boogie Nights poster'>
+            <span><b>Boogie Nights</b><em>1997</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Magnolia%201999' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/magnolia-1999-0f26bf98.jpg' alt='Magnolia poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Magnolia%201999' target='_blank' rel='noopener noreferrer'>Magnolia <span>(1999)</span></a><small>Good bridge between your affection for ensemble films, dark comedy, and emotional excess.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/There%20Will%20Be%20Blood%202007' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/there-will-be-blood-2007-efca509d.jpg' alt='There Will Be Blood poster'></a>
+        <div><a href='https://letterboxd.com/search/films/There%20Will%20Be%20Blood%202007' target='_blank' rel='noopener noreferrer'>There Will Be Blood <span>(2007)</span></a><small>PTA at full tragic scale; fits your taste for morally heavy, controlled films.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/The%20Master%202012' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-master-2012-1721d517.jpg' alt='The Master poster'></a>
+        <div><a href='https://letterboxd.com/search/films/The%20Master%202012' target='_blank' rel='noopener noreferrer'>The Master <span>(2012)</span></a><small>You rated Punch-Drunk Love very highly; this is the PTA psychological/spiritual follow-up to prioritize.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Boogie%20Nights%201997' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/boogie-nights-1997-95cc1421.jpg' alt='Boogie Nights poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Boogie%20Nights%201997' target='_blank' rel='noopener noreferrer'>Boogie Nights <span>(1997)</span></a><small>If you want the energetic early PTA side after Punch-Drunk Love.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Phantom%20Thread%202017' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/phantom-thread-2017-f34b1635.jpg' alt='Phantom Thread poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Phantom%20Thread%202017' target='_blank' rel='noopener noreferrer'>Phantom Thread <span>(2017)</span></a><small>Precise, obsessive, and funny in a dry way; likely a strong match.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>4 films · 2 priority one</div>
+        <h3>Apichatpong Weerasethakul</h3>
+        <p class='subtitle'>Dream logic, myth, and quiet trance</p>
+        <p>You already have Uncle Boonmee; these turn that lone title into a real pocket.</p>
+        <p class='folder'>Folder: Apichatpong Weerasethakul</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/film/tropical-malady/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/tropical-malady-2004-78f8d770.jpg' alt='Tropical Malady poster'>
+            <span><b>Tropical Malady</b><em>2004</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/syndromes-and-a-century/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/syndromes-and-a-century-2006-c197b7a7.jpg' alt='Syndromes and a Century poster'>
+            <span><b>Syndromes and a Century</b><em>2006</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/blissfully-yours/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/blissfully-yours-2002-e8fcd037.jpg' alt='Blissfully Yours poster'>
+            <span><b>Blissfully Yours</b><em>2002</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/cemetery-of-splendor/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/cemetery-of-splendor-2015-4912c415.jpg' alt='Cemetery of Splendor poster'>
+            <span><b>Cemetery of Splendor</b><em>2015</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/tropical-malady/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/tropical-malady-2004-78f8d770.jpg' alt='Tropical Malady poster'></a>
+        <div><a href='https://letterboxd.com/film/tropical-malady/' target='_blank' rel='noopener noreferrer'>Tropical Malady <span>(2004)</span></a><small>Best next Apichatpong after Uncle Boonmee; dream logic, myth, and split structure.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/syndromes-and-a-century/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/syndromes-and-a-century-2006-c197b7a7.jpg' alt='Syndromes and a Century poster'></a>
+        <div><a href='https://letterboxd.com/film/syndromes-and-a-century/' target='_blank' rel='noopener noreferrer'>Syndromes and a Century <span>(2006)</span></a><small>Pairs well with Cemetery of Splendor and Uncle Boonmee; calm surface, strange inner rhythm.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/blissfully-yours/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/blissfully-yours-2002-e8fcd037.jpg' alt='Blissfully Yours poster'></a>
+        <div><a href='https://letterboxd.com/film/blissfully-yours/' target='_blank' rel='noopener noreferrer'>Blissfully Yours <span>(2002)</span></a><small>Earlier Apichatpong; useful if you want the director arc to feel complete.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/cemetery-of-splendor/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/cemetery-of-splendor-2015-4912c415.jpg' alt='Cemetery of Splendor poster'></a>
+        <div><a href='https://letterboxd.com/film/cemetery-of-splendor/' target='_blank' rel='noopener noreferrer'>Cemetery of Splendor <span>(2015)</span></a><small>Quiet dream-state cinema; add after Tropical Malady and Syndromes.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 2 priority one</div>
+        <h3>Abbas Kiarostami</h3>
+        <p class='subtitle'>Director shelf candidate</p>
+        <p>A focused set that makes more sense together than as scattered one-off additions.</p>
+        <p class='folder'>Folder: Abbas Kiarostami</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Where%20Is%20the%20Friend%27s%20House%3F%201987' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/where-is-the-friend-s-house-1987-c87957f0.jpg' alt='Where Is the Friend&#x27;s House? poster'>
+            <span><b>Where Is the Friend&#x27;s House?</b><em>1987</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Close-Up%201990' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/close-up-1990-42bb768d.jpg' alt='Close-Up poster'>
+            <span><b>Close-Up</b><em>1990</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Where%20Is%20the%20Friend%27s%20House%3F%201987' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/where-is-the-friend-s-house-1987-c87957f0.jpg' alt='Where Is the Friend&#x27;s House? poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Where%20Is%20the%20Friend%27s%20House%3F%201987' target='_blank' rel='noopener noreferrer'>Where Is the Friend&#x27;s House? <span>(1987)</span></a><small>Adds Kiarostami&#x27;s Koker cycle and balances Taste of Cherry/Certified Copy.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Close-Up%201990' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/close-up-1990-42bb768d.jpg' alt='Close-Up poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Close-Up%201990' target='_blank' rel='noopener noreferrer'>Close-Up <span>(1990)</span></a><small>Probably the most important missing Kiarostami for your collection.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 2 priority one</div>
+        <h3>Akira Kurosawa</h3>
+        <p class='subtitle'>Watchlist priority</p>
+        <p>Your watchlist already points here; grouping the films makes it easier to build a real director pocket.</p>
+        <p class='folder'>Folder: Akira Kurosawa</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/film/the-bad-sleep-well/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/the-bad-sleep-well-1960-bacbc8b2.jpg' alt='The Bad Sleep Well poster'>
+            <span><b>The Bad Sleep Well</b><em>1960</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/High%20and%20Low%201963' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/high-and-low-1963-0cad6ac6.jpg' alt='High and Low poster'>
+            <span><b>High and Low</b><em>1963</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/the-bad-sleep-well/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-bad-sleep-well-1960-bacbc8b2.jpg' alt='The Bad Sleep Well poster'></a>
+        <div><a href='https://letterboxd.com/film/the-bad-sleep-well/' target='_blank' rel='noopener noreferrer'>The Bad Sleep Well <span>(1960)</span></a><small>Deepens your Kurosawa folder beyond samurai/period work into corporate noir and revenge.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/High%20and%20Low%201963' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/high-and-low-1963-0cad6ac6.jpg' alt='High and Low poster'></a>
+        <div><a href='https://letterboxd.com/search/films/High%20and%20Low%201963' target='_blank' rel='noopener noreferrer'>High and Low <span>(1963)</span></a><small>Modern Kurosawa crime masterpiece; complements The Bad Sleep Well.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 2 priority one</div>
+        <h3>Andrei Tarkovsky</h3>
+        <p class='subtitle'>Director shelf candidate</p>
+        <p>A focused set that makes more sense together than as scattered one-off additions.</p>
+        <p class='folder'>Folder: Andrei Tarkovsky</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Mirror%201975' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/mirror-1975-00667585.jpg' alt='Mirror poster'>
+            <span><b>Mirror</b><em>1975</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Stalker%201979' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/stalker-1979-79973e9b.jpg' alt='Stalker poster'>
+            <span><b>Stalker</b><em>1979</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Mirror%201975' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/mirror-1975-00667585.jpg' alt='Mirror poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Mirror%201975' target='_blank' rel='noopener noreferrer'>Mirror <span>(1975)</span></a><small>The more memory-poem side of Tarkovsky; add after or with Stalker.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Stalker%201979' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/stalker-1979-79973e9b.jpg' alt='Stalker poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Stalker%201979' target='_blank' rel='noopener noreferrer'>Stalker <span>(1979)</span></a><small>Surprising absence given your spiritual/slow-cinema taste; start Tarkovsky here.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 2 priority one</div>
+        <h3>David Cronenberg</h3>
+        <p class='subtitle'>Watchlist priority</p>
+        <p>Your watchlist already points here; grouping the films makes it easier to build a real director pocket.</p>
+        <p class='folder'>Folder: David Cronenberg</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Videodrome%201983' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/videodrome-1983-3bec21be.jpg' alt='Videodrome poster'>
+            <span><b>Videodrome</b><em>1983</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/crash/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/crash-1996-03fd8675.jpg' alt='Crash poster'>
+            <span><b>Crash</b><em>1996</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Videodrome%201983' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/videodrome-1983-3bec21be.jpg' alt='Videodrome poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Videodrome%201983' target='_blank' rel='noopener noreferrer'>Videodrome <span>(1983)</span></a><small>Your Cronenberg lane needs this body/media horror cornerstone.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/crash/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/crash-1996-03fd8675.jpg' alt='Crash poster'></a>
+        <div><a href='https://letterboxd.com/film/crash/' target='_blank' rel='noopener noreferrer'>Crash <span>(1996)</span></a><small>You already have Cronenberg in seen and director folders; this is the missing extreme Cronenberg piece.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 2 priority one</div>
+        <h3>Edward Yang</h3>
+        <p class='subtitle'>Director shelf candidate</p>
+        <p>A focused set that makes more sense together than as scattered one-off additions.</p>
+        <p class='folder'>Folder: Edward Yang</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/A%20Brighter%20Summer%20Day%201991' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/a-brighter-summer-day-1991-cc6b41a5.jpg' alt='A Brighter Summer Day poster'>
+            <span><b>A Brighter Summer Day</b><em>1991</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Yi%20Yi%202000' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/yi-yi-2000-6bcea245.jpg' alt='Yi Yi poster'>
+            <span><b>Yi Yi</b><em>2000</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/A%20Brighter%20Summer%20Day%201991' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/a-brighter-summer-day-1991-cc6b41a5.jpg' alt='A Brighter Summer Day poster'></a>
+        <div><a href='https://letterboxd.com/search/films/A%20Brighter%20Summer%20Day%201991' target='_blank' rel='noopener noreferrer'>A Brighter Summer Day <span>(1991)</span></a><small>Long-form social and personal tragedy; good with Hu Bo and Lee Chang-dong.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Yi%20Yi%202000' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/yi-yi-2000-6bcea245.jpg' alt='Yi Yi poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Yi%20Yi%202000' target='_blank' rel='noopener noreferrer'>Yi Yi <span>(2000)</span></a><small>A major humane epic; expands your East Asian modern-cinema shelf.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 2 priority one</div>
+        <h3>Federico Fellini</h3>
+        <p class='subtitle'>Director shelf candidate</p>
+        <p>A focused set that makes more sense together than as scattered one-off additions.</p>
+        <p class='folder'>Folder: Federico Fellini</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Nights%20of%20Cabiria%201957' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/nights-of-cabiria-1957-33195569.jpg' alt='Nights of Cabiria poster'>
+            <span><b>Nights of Cabiria</b><em>1957</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Amarcord%201973' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/amarcord-1973-844a5a0f.jpg' alt='Amarcord poster'>
+            <span><b>Amarcord</b><em>1973</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Nights%20of%20Cabiria%201957' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/nights-of-cabiria-1957-33195569.jpg' alt='Nights of Cabiria poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Nights%20of%20Cabiria%201957' target='_blank' rel='noopener noreferrer'>Nights of Cabiria <span>(1957)</span></a><small>Key Fellini missing between La Strada and 8½.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Amarcord%201973' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/amarcord-1973-844a5a0f.jpg' alt='Amarcord poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Amarcord%201973' target='_blank' rel='noopener noreferrer'>Amarcord <span>(1973)</span></a><small>Late-memory Fellini; gives the folder a broader arc.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 2 priority one</div>
+        <h3>Park Chan-wook</h3>
+        <p class='subtitle'>Director shelf candidate</p>
+        <p>A focused set that makes more sense together than as scattered one-off additions.</p>
+        <p class='folder'>Folder: Park Chan-wook</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Oldboy%202003' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/oldboy-2003-fc8dfcec.jpg' alt='Oldboy poster'>
+            <span><b>Oldboy</b><em>2003</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Decision%20to%20Leave%202022' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/decision-to-leave-2022-76ebb478.jpg' alt='Decision to Leave poster'>
+            <span><b>Decision to Leave</b><em>2022</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Oldboy%202003' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/oldboy-2003-fc8dfcec.jpg' alt='Oldboy poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Oldboy%202003' target='_blank' rel='noopener noreferrer'>Oldboy <span>(2003)</span></a><small>Your Park folder is strong but missing the popular revenge-trilogy anchor.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Decision%20to%20Leave%202022' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/decision-to-leave-2022-76ebb478.jpg' alt='Decision to Leave poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Decision%20to%20Leave%202022' target='_blank' rel='noopener noreferrer'>Decision to Leave <span>(2022)</span></a><small>Modern Park; cleaner romantic obsession after The Handmaiden/Thirst.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 2 priority one</div>
+        <h3>Yasujiro Ozu</h3>
+        <p class='subtitle'>Domestic time and emotional restraint</p>
+        <p>The central Ozu works sharpen the contemplative side of the collection.</p>
+        <p class='folder'>Folder: Yasujiro Ozu</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Late%20Spring%201949' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/late-spring-1949-8d8fd3bf.jpg' alt='Late Spring poster'>
+            <span><b>Late Spring</b><em>1949</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Tokyo%20Story%201953' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/tokyo-story-1953-880633c4.jpg' alt='Tokyo Story poster'>
+            <span><b>Tokyo Story</b><em>1953</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Late%20Spring%201949' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/late-spring-1949-8d8fd3bf.jpg' alt='Late Spring poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Late%20Spring%201949' target='_blank' rel='noopener noreferrer'>Late Spring <span>(1949)</span></a><small>Adds the Noriko-cycle emotional core; ideal companion to Tokyo Story.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Tokyo%20Story%201953' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/tokyo-story-1953-880633c4.jpg' alt='Tokyo Story poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Tokyo%20Story%201953' target='_blank' rel='noopener noreferrer'>Tokyo Story <span>(1953)</span></a><small>You only have late Ozu; this is the central Ozu title to add next.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>3 films · 1 priority one</div>
+        <h3>Denis Villeneuve</h3>
+        <p class='subtitle'>Diary-informed gap</p>
+        <p>This director matches signals from your logged taste and should be tested before widening the shelf.</p>
+        <p class='folder'>Folder: Denis Villeneuve</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Incendies%202010' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/incendies-2010-6ae1baea.jpg' alt='Incendies poster'>
+            <span><b>Incendies</b><em>2010</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Prisoners%202013' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/prisoners-2013-41b40d40.jpg' alt='Prisoners poster'>
+            <span><b>Prisoners</b><em>2013</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Blade%20Runner%202049%202017' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/blade-runner-2049-2017-cf48c920.jpg' alt='Blade Runner 2049 poster'>
+            <span><b>Blade Runner 2049</b><em>2017</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Incendies%202010' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/incendies-2010-6ae1baea.jpg' alt='Incendies poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Incendies%202010' target='_blank' rel='noopener noreferrer'>Incendies <span>(2010)</span></a><small>You rated Arrival highly and already have Sicario; this is the intense early Villeneuve add.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Prisoners%202013' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/prisoners-2013-41b40d40.jpg' alt='Prisoners poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Prisoners%202013' target='_blank' rel='noopener noreferrer'>Prisoners <span>(2013)</span></a><small>If you want the grim thriller side that connects Arrival/Sicario to your darker taste.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Blade%20Runner%202049%202017' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/blade-runner-2049-2017-cf48c920.jpg' alt='Blade Runner 2049 poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Blade%20Runner%202049%202017' target='_blank' rel='noopener noreferrer'>Blade Runner 2049 <span>(2017)</span></a><small>You have Blade Runner and liked Arrival; this is a logical sci-fi collection add.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 1 priority one</div>
+        <h3>Bong Joon-ho</h3>
+        <p class='subtitle'>Diary-informed gap</p>
+        <p>This director matches signals from your logged taste and should be tested before widening the shelf.</p>
+        <p class='folder'>Folder: Bong Joon-ho</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/Memories%20of%20Murder%202003' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/memories-of-murder-2003-0e662594.jpg' alt='Memories of Murder poster'>
+            <span><b>Memories of Murder</b><em>2003</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Mother%202009' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/mother-2009-ddb3fa64.jpg' alt='Mother poster'>
+            <span><b>Mother</b><em>2009</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Memories%20of%20Murder%202003' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/memories-of-murder-2003-0e662594.jpg' alt='Memories of Murder poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Memories%20of%20Murder%202003' target='_blank' rel='noopener noreferrer'>Memories of Murder <span>(2003)</span></a><small>You gave Parasite top marks; this is the next Bong film to add, especially for crime and social dread.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Mother%202009' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/mother-2009-ddb3fa64.jpg' alt='Mother poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Mother%202009' target='_blank' rel='noopener noreferrer'>Mother <span>(2009)</span></a><small>A darker, stranger Bong companion after Memories of Murder.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 1 priority one</div>
+        <h3>Jia Zhangke</h3>
+        <p class='subtitle'>Modern China, drift, and social change</p>
+        <p>Add him when you want the collection to track history through landscapes and bodies.</p>
+        <p class='folder'>Folder: Jia Zhangke</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/film/platform/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/platform-2000-550e1c93.jpg' alt='Platform poster'>
+            <span><b>Platform</b><em>2000</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/a-touch-of-sin/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/a-touch-of-sin-2013-bd8a0be2.jpg' alt='A Touch of Sin poster'>
+            <span><b>A Touch of Sin</b><em>2013</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/platform/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/platform-2000-550e1c93.jpg' alt='Platform poster'></a>
+        <div><a href='https://letterboxd.com/film/platform/' target='_blank' rel='noopener noreferrer'>Platform <span>(2000)</span></a><small>Adds Chinese slow cinema and social change; strong match for Hu Bo and Tsai Ming-liang interests.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/a-touch-of-sin/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/a-touch-of-sin-2013-bd8a0be2.jpg' alt='A Touch of Sin poster'></a>
+        <div><a href='https://letterboxd.com/film/a-touch-of-sin/' target='_blank' rel='noopener noreferrer'>A Touch of Sin <span>(2013)</span></a><small>More violent, fragmented Jia; good after Platform.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 1 priority one</div>
+        <h3>Joel Coen, Ethan Coen</h3>
+        <p class='subtitle'>Diary-informed gap</p>
+        <p>This director matches signals from your logged taste and should be tested before widening the shelf.</p>
+        <p class='folder'>Folder: Joel Coen, Ethan Coen</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/No%20Country%20for%20Old%20Men%202007' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/no-country-for-old-men-2007-c1ac0f2e.jpg' alt='No Country for Old Men poster'>
+            <span><b>No Country for Old Men</b><em>2007</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Blood%20Simple%201984' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/blood-simple-1984-6865ff4c.jpg' alt='Blood Simple poster'>
+            <span><b>Blood Simple</b><em>1984</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/No%20Country%20for%20Old%20Men%202007' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/no-country-for-old-men-2007-c1ac0f2e.jpg' alt='No Country for Old Men poster'></a>
+        <div><a href='https://letterboxd.com/search/films/No%20Country%20for%20Old%20Men%202007' target='_blank' rel='noopener noreferrer'>No Country for Old Men <span>(2007)</span></a><small>You rated Fargo highly and already collect the Coens; this is the missing modern anchor.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Blood%20Simple%201984' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/blood-simple-1984-6865ff4c.jpg' alt='Blood Simple poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Blood%20Simple%201984' target='_blank' rel='noopener noreferrer'>Blood Simple <span>(1984)</span></a><small>Adds the Coens’ origin point: noir, deadpan, cruel, and compact.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 1 priority one</div>
+        <h3>Kenji Mizoguchi</h3>
+        <p class='subtitle'>Tragic grace and period movement</p>
+        <p>A strong next Japanese shelf beside Kurosawa and Ozu.</p>
+        <p class='folder'>Folder: Kenji Mizoguchi</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/film/ugetsu/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/ugetsu-1953-e14174cf.jpg' alt='Ugetsu poster'>
+            <span><b>Ugetsu</b><em>1953</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Sansho%20the%20Bailiff%201954' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/sansho-the-bailiff-1954-d0fcbaa1.jpg' alt='Sansho the Bailiff poster'>
+            <span><b>Sansho the Bailiff</b><em>1954</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/ugetsu/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/ugetsu-1953-e14174cf.jpg' alt='Ugetsu poster'></a>
+        <div><a href='https://letterboxd.com/film/ugetsu/' target='_blank' rel='noopener noreferrer'>Ugetsu <span>(1953)</span></a><small>A major Japanese-cinema gap beside Ozu and Kurosawa; poetic, haunted, and canonical.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Sansho%20the%20Bailiff%201954' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/sansho-the-bailiff-1954-d0fcbaa1.jpg' alt='Sansho the Bailiff poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Sansho%20the%20Bailiff%201954' target='_blank' rel='noopener noreferrer'>Sansho the Bailiff <span>(1954)</span></a><small>Add after Ugetsu; one of Mizoguchi&#x27;s other central works.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>2 films · 1 priority one</div>
+        <h3>Martin Scorsese</h3>
+        <p class='subtitle'>Diary-informed gap</p>
+        <p>This director matches signals from your logged taste and should be tested before widening the shelf.</p>
+        <p class='folder'>Folder: Martin Scorsese</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/search/films/The%20King%20of%20Comedy%201982' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/the-king-of-comedy-1982-e6f64bbf.jpg' alt='The King of Comedy poster'>
+            <span><b>The King of Comedy</b><em>1982</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/search/films/Bringing%20Out%20the%20Dead%201999' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/bringing-out-the-dead-1999-7a4eebaf.jpg' alt='Bringing Out the Dead poster'>
+            <span><b>Bringing Out the Dead</b><em>1999</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/The%20King%20of%20Comedy%201982' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/the-king-of-comedy-1982-e6f64bbf.jpg' alt='The King of Comedy poster'></a>
+        <div><a href='https://letterboxd.com/search/films/The%20King%20of%20Comedy%201982' target='_blank' rel='noopener noreferrer'>The King of Comedy <span>(1982)</span></a><small>You liked After Hours; this is Scorsese’s other major uncomfortable comedy-of-obsession.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/search/films/Bringing%20Out%20the%20Dead%201999' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/bringing-out-the-dead-1999-7a4eebaf.jpg' alt='Bringing Out the Dead poster'></a>
+        <div><a href='https://letterboxd.com/search/films/Bringing%20Out%20the%20Dead%201999' target='_blank' rel='noopener noreferrer'>Bringing Out the Dead <span>(1999)</span></a><small>A nocturnal, anxious Scorsese branch that pairs well with After Hours.</small></div>
+      </li></ul>
+      </details>
+    </article>
+    <article class='director-card'>
+      <div class='director-copy'>
+        <div class='overline'>3 films · 0 priority one</div>
+        <h3>G. Aravindan</h3>
+        <p class='subtitle'>Watchlist priority</p>
+        <p>Your watchlist already points here; grouping the films makes it easier to build a real director pocket.</p>
+        <p class='folder'>Folder: G. Aravindan</p>
+      </div>
+      <div class='poster-mosaic'>
+          <a class='tile' href='https://letterboxd.com/film/kanchana-sita/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/kanchana-sita-1978-33bf9151.jpg' alt='Kanchana Sita poster'>
+            <span><b>Kanchana Sita</b><em>1978</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/kummatty/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/kummatty-1979-716d37bc.jpg' alt='Kummatty poster'>
+            <span><b>Kummatty</b><em>1979</em></span>
+          </a>
+          <a class='tile' href='https://letterboxd.com/film/chidambaram/' target='_blank' rel='noopener noreferrer'>
+            <img loading='lazy' src='film-collection-posters/chidambaram-1985-75335a9a.jpg' alt='Chidambaram poster'>
+            <span><b>Chidambaram</b><em>1985</em></span>
+          </a></div>
+      <details>
+        <summary>Show films in this spotlight</summary>
+        <ul class='film-list'>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/kanchana-sita/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/kanchana-sita-1978-33bf9151.jpg' alt='Kanchana Sita poster'></a>
+        <div><a href='https://letterboxd.com/film/kanchana-sita/' target='_blank' rel='noopener noreferrer'>Kanchana Sita <span>(1978)</span></a><small>Mythological minimalism; very much in line with your austere/poetic taste.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/kummatty/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/kummatty-1979-716d37bc.jpg' alt='Kummatty poster'></a>
+        <div><a href='https://letterboxd.com/film/kummatty/' target='_blank' rel='noopener noreferrer'>Kummatty <span>(1979)</span></a><small>A key Aravindan title; gentle, mythic, regional.</small></div>
+      </li>
+      <li>
+        <a class='mini-poster' href='https://letterboxd.com/film/chidambaram/' target='_blank' rel='noopener noreferrer'><img loading='lazy' src='film-collection-posters/chidambaram-1985-75335a9a.jpg' alt='Chidambaram poster'></a>
+        <div><a href='https://letterboxd.com/film/chidambaram/' target='_blank' rel='noopener noreferrer'>Chidambaram <span>(1985)</span></a><small>Indian parallel-cinema branch; add with Kummatty, Esthappan, and Kanchana Sita.</small></div>
+      </li></ul>
+      </details>
+    </article></div>
+  </section>
+  <section>
+    <div class='section-title'>
+      <div><span class='eyebrow'>single-film additions</span><h2>Sharp One-Offs</h2></div>
+      <p>Useful individual adds that do not need a full spotlight yet.</p>
+    </div>
+    <div class='single-grid'>
+  <a class='single-card' href='https://letterboxd.com/film/hard-to-be-a-god/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/hard-to-be-a-god-2013-512c0f9b.jpg' alt='Hard to Be a God poster'>
+    <span><b>Hard to Be a God</b><em>2013 · Aleksei German</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/Possession%201981' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/possession-1981-0ff58f82.jpg' alt='Possession poster'>
+    <span><b>Possession</b><em>1981 · Andrzej Zulawski</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-turin-horse/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-turin-horse-2011-03dca0ee.jpg' alt='The Turin Horse poster'>
+    <span><b>The Turin Horse</b><em>2011 · Bela Tarr</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-man-who-sleeps/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-man-who-sleeps-1974-dfe97598.jpg' alt='The Man Who Sleeps poster'>
+    <span><b>The Man Who Sleeps</b><em>1974 · Bernard Queysanne</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/blow-out/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/blow-out-1981-83602d7a.jpg' alt='Blow Out poster'>
+    <span><b>Blow Out</b><em>1981 · Brian De Palma</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/Jeanne%20Dielman%201975' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/jeanne-dielman-23-quai-du-commerce-1080-bruxelles-1975-f7eadb89.jpg' alt='Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles poster'>
+    <span><b>Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles</b><em>1975 · Chantal Akerman</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/Beau%20Travail%201999' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/beau-travail-1999-aac7a5d8.jpg' alt='Beau Travail poster'>
+    <span><b>Beau Travail</b><em>1999 · Claire Denis</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/suspiria/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/suspiria-1977-467bced4.jpg' alt='Suspiria poster'>
+    <span><b>Suspiria</b><em>1977 · Dario Argento</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/Eraserhead%201977' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/eraserhead-1977-fa40ff08.jpg' alt='Eraserhead poster'>
+    <span><b>Eraserhead</b><em>1977 · David Lynch</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/belladonna-of-sadness/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/belladonna-of-sadness-1973-fab37a98.jpg' alt='Belladonna of Sadness poster'>
+    <span><b>Belladonna of Sadness</b><em>1973 · Eiichi Yamamoto</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-house-is-black/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-house-is-black-1963-814e3590.jpg' alt='The House Is Black poster'>
+    <span><b>The House Is Black</b><em>1963 · Forugh Farrokhzad</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-conversation/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-conversation-1974-06f9760b.jpg' alt='The Conversation poster'>
+    <span><b>The Conversation</b><em>1974 · Francis Ford Coppola</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/army-of-shadows/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/army-of-shadows-1969-7059206c.jpg' alt='Army of Shadows poster'>
+    <span><b>Army of Shadows</b><em>1969 · Jean-Pierre Melville</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-act-of-killing/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-act-of-killing-2012-b8337f38.jpg' alt='The Act of Killing poster'>
+    <span><b>The Act of Killing</b><em>2012 · Joshua Oppenheimer</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-cremator/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-cremator-1969-edc37d22.jpg' alt='The Cremator poster'>
+    <span><b>The Cremator</b><em>1969 · Juraj Herz</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-ascent/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-ascent-1977-50bd1ea9.jpg' alt='The Ascent poster'>
+    <span><b>The Ascent</b><em>1977 · Larisa Shepitko</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/son-of-saul/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/son-of-saul-2015-c8375f2a.jpg' alt='Son of Saul poster'>
+    <span><b>Son of Saul</b><em>2015 · Laszlo Nemes</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/my-dinner-with-andre/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/my-dinner-with-andre-1981-dff88289.jpg' alt='My Dinner with Andre poster'>
+    <span><b>My Dinner with Andre</b><em>1981 · Louis Malle</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/angels-egg/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/angel-s-egg-1985-0d556ad2.jpg' alt='Angel&#x27;s Egg poster'>
+    <span><b>Angel&#x27;s Egg</b><em>1985 · Mamoru Oshii</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/Cache%202005' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/cache-2005-f8eb30c0.jpg' alt='Cache poster'>
+    <span><b>Cache</b><em>2005 · Michael Haneke</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/The%20Wailing%202016' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-wailing-2016-78043183.jpg' alt='The Wailing poster'>
+    <span><b>The Wailing</b><em>2016 · Na Hong-jin</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/death-by-hanging/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/death-by-hanging-1968-a265bd37.jpg' alt='Death by Hanging poster'>
+    <span><b>Death by Hanging</b><em>1968 · Nagisa Oshima</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/black-girl-1966/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/black-girl-1966-c5856c31.jpg' alt='Black Girl poster'>
+    <span><b>Black Girl</b><em>1966 · Ousmane Sembene</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/nashville/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/nashville-1975-d3939556.jpg' alt='Nashville poster'>
+    <span><b>Nashville</b><em>1975 · Robert Altman</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/Barry%20Lyndon%201975' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/barry-lyndon-1975-4d16b691.jpg' alt='Barry Lyndon poster'>
+    <span><b>Barry Lyndon</b><em>1975 · Stanley Kubrick</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/daisies/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/daisies-1966-f8109f3b.jpg' alt='Daisies poster'>
+    <span><b>Daisies</b><em>1966 · Vera Chytilova</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/Aguirre%2C%20the%20Wrath%20of%20God%201972' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/aguirre-the-wrath-of-god-1972-3318c961.jpg' alt='Aguirre, the Wrath of God poster'>
+    <span><b>Aguirre, the Wrath of God</b><em>1972 · Werner Herzog</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-fifth-seal/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-fifth-seal-1976-07a65a18.jpg' alt='The Fifth Seal poster'>
+    <span><b>The Fifth Seal</b><em>1976 · Zoltan Fabri</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/a-girl-walks-home-alone-at-night/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/a-girl-walks-home-alone-at-night-2014-30c4b7d4.jpg' alt='A Girl Walks Home Alone at Night poster'>
+    <span><b>A Girl Walks Home Alone at Night</b><em>2014 · Ana Lily Amirpour</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-given-word/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-given-word-1962-1bb1d6fe.jpg' alt='The Given Word poster'>
+    <span><b>The Given Word</b><em>1962 · Anselmo Duarte</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/meiyazhagan/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/meiyazhagan-2024-7a97f5ac.jpg' alt='Meiyazhagan poster'>
+    <span><b>Meiyazhagan</b><em>2024 · C. Prem Kumar</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/search/films/Portrait%20of%20a%20Lady%20on%20Fire%202019' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/portrait-of-a-lady-on-fire-2019-b5e30976.jpg' alt='Portrait of a Lady on Fire poster'>
+    <span><b>Portrait of a Lady on Fire</b><em>2019 · Celine Sciamma</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/the-wolf-house/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-wolf-house-2018-71584a7c.jpg' alt='The Wolf House poster'>
+    <span><b>The Wolf House</b><em>2018 · Cristobal Leon, Joaquin Cocina</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/investigation-of-a-citizen-above-suspicion/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/investigation-of-a-citizen-above-suspicion-1970-dd2972be.jpg' alt='Investigation of a Citizen Above Suspicion poster'>
+    <span><b>Investigation of a Citizen Above Suspicion</b><em>1970 · Elio Petri</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/as-i-was-moving-ahead-occasionally-i-saw/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/as-i-was-moving-ahead-occasionally-i-saw-brief-glimpses-of-beauty-2000-e4273221.jpg' alt='As I Was Moving Ahead, Occasionally I Saw Brief Glimpses of Beauty poster'>
+    <span><b>As I Was Moving Ahead, Occasionally I Saw Brief Glimpses of Beauty</b><em>2000 · Jonas Mekas</em></span>
+  </a>
+  <a class='single-card' href='https://letterboxd.com/film/bacurau/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/bacurau-2019-1461dffc.jpg' alt='Bacurau poster'>
+    <span><b>Bacurau</b><em>2019 · Kleber Mendonca Filho, Juliano Dornelles</em></span>
+  </a></div>
+  </section>
+  <section>
+    <div class='section-title'>
+      <div><span class='eyebrow'>already in D:\FILMS</span><h2>Do Not Hunt Twice</h2></div>
+      <p>These were part of the recommendation logic but already exist in your collection.</p>
+    </div>
+    <div class='owned-grid'>
+  <a class='owned-card' href='https://letterboxd.com/film/uncle-boonmee-who-can-recall-his-past-lives/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/uncle-boonmee-who-can-recall-his-past-lives-2010-da2827af.jpg' alt='Uncle Boonmee Who Can Recall His Past Lives poster'>
+    <span><b>Uncle Boonmee Who Can Recall His Past Lives</b><em>Apichatpong Weerasethakul · 2010</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/8-half/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/8-1963-9399168e.jpg' alt='8½ poster'>
+    <span><b>8½</b><em>Federico Fellini · 1963</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/an-elephant-sitting-still/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/an-elephant-sitting-still-2018-9be4cfd8.jpg' alt='An Elephant Sitting Still poster'>
+    <span><b>An Elephant Sitting Still</b><em>Hu Bo · 2018</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/persona/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/persona-1966-fe9752e6.jpg' alt='Persona poster'>
+    <span><b>Persona</b><em>Ingmar Bergman · 1966</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/cries-and-whispers/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/cries-and-whispers-1972-b295899f.jpg' alt='Cries and Whispers poster'>
+    <span><b>Cries and Whispers</b><em>Ingmar Bergman · 1972</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/a-woman-under-the-influence/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/a-woman-under-the-influence-1974-3cf77e82.jpg' alt='A Woman Under the Influence poster'>
+    <span><b>A Woman Under the Influence</b><em>John Cassavetes · 1974</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/raging-bull/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/raging-bull-1980-371dab0b.jpg' alt='Raging Bull poster'>
+    <span><b>Raging Bull</b><em>Martin Scorsese · 1980</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/once-upon-a-time-in-anatolia/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/once-upon-a-time-in-anatolia-2011-6e15d869.jpg' alt='Once Upon a Time in Anatolia poster'>
+    <span><b>Once Upon a Time in Anatolia</b><em>Nuri Bilge Ceylan · 2011</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/salo-or-the-120-days-of-sodom/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/salo-or-the-120-days-of-sodom-1975-7598f05a.jpg' alt='Salo, or the 120 Days of Sodom poster'>
+    <span><b>Salo, or the 120 Days of Sodom</b><em>Pier Paolo Pasolini · 1975</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/paths-of-glory/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/paths-of-glory-1957-98002d06.jpg' alt='Paths of Glory poster'>
+    <span><b>Paths of Glory</b><em>Stanley Kubrick · 1957</em></span>
+  </a>
+  <a class='owned-card' href='https://letterboxd.com/film/the-tree-of-life-2011/' target='_blank' rel='noopener noreferrer'>
+    <img loading='lazy' src='film-collection-posters/the-tree-of-life-2011-e6fd815d.jpg' alt='The Tree of Life poster'>
+    <span><b>The Tree of Life</b><em>Terrence Malick · 2011</em></span>
+  </a></div>
+  </section>
+  <p class='footer-note'>Generated 2026-05-20 02:08 from your Letterboxd watchlist, diary signals, and the current D:\FILMS inventory. Watch-next edits are saved in this browser.</p>
+</main>
+<script>
+const seedWatch = [{"title": "Taste Of Cherry", "year": "1997", "director": "Abbas Kiarostami", "priority": "W1", "poster": "film-collection-posters/taste-of-cherry-1997-c2a7e6bd.jpg", "path": "D:\\FILMS\\Abbas Kiarostami\\Taste Of Cherry (1997).avi", "reason": "Existential, minimal, and exactly aligned with the slow moral cinema side of the collection.", "link": "https://letterboxd.com/film/taste-of-cherry/"}, {"title": "Satantango", "year": "1994", "director": "Bela Tarr", "priority": "W1", "poster": "film-collection-posters/satantango-1994-43679bed.jpg", "path": "D:\\FILMS\\Béla Tarr\\Satantango (1994).mp4", "reason": "The serious long-watch in the collection; save for the right mood, but keep it visible.", "link": "https://letterboxd.com/film/satantango/"}, {"title": "Persona", "year": "1966", "director": "Ingmar Bergman", "priority": "W1", "poster": "film-collection-posters/persona-1966-fe9752e6.jpg", "path": "D:\\FILMS\\Ingmar Bergman\\Persona (1966).mp4", "reason": "Best immediate bridge from your Lynch/Bergman/psychological taste into the unseen collection.", "link": "https://letterboxd.com/film/persona/"}, {"title": "A Woman Under the Influence", "year": "1974", "director": "John Cassavetes", "priority": "W1", "poster": "film-collection-posters/a-woman-under-the-influence-1974-3cf77e82.jpg", "path": "D:\\FILMS\\John Cassavetes\\A Woman Under the Influence (1974).mkv", "reason": "Emotionally raw and actor-driven; the best counterweight to the highly formal films.", "link": "https://letterboxd.com/film/a-woman-under-the-influence/"}, {"title": "Secret Sunshine", "year": "2007", "director": "Lee Chang-dong", "priority": "W1", "poster": "film-collection-posters/secret-sunshine-2007-998ece1c.jpg", "path": "D:\\FILMS\\Lee Chang-dong\\Secret Sunshine (2007).mp4", "reason": "One of the strongest unseen films you already have; grief, faith, and moral rupture.", "link": "https://letterboxd.com/film/secret-sunshine/"}, {"title": "The White Ribbon", "year": "2009", "director": "Michael Haneke", "priority": "W1", "poster": "film-collection-posters/the-white-ribbon-2009-f842a169.jpg", "path": "D:\\FILMS\\Michael Haneke\\The White Ribbon (2009).mkv", "reason": "Cold moral dread; matches your interest in Haneke, Zone of Interest, and severe cinema.", "link": "https://letterboxd.com/film/the-white-ribbon/"}, {"title": "The Handmaiden", "year": "2016", "director": "Park Chan-wook", "priority": "W1", "poster": "film-collection-posters/the-handmaiden-2016-c19504ca.jpg", "path": "D:\\FILMS\\Park Chan-wook\\The Handmaiden (2016).mkv", "reason": "A strong next watch for your twisty, sensual, cruel, formally controlled lane.", "link": "https://letterboxd.com/film/the-handmaiden/"}, {"title": "In the Mood for Love", "year": "2000", "director": "Wong Kar-wai", "priority": "W1", "poster": "film-collection-posters/in-the-mood-for-love-2000-a6c34fa7.jpg", "path": "D:\\FILMS\\Wong Kar-wai\\In the Mood for Love (2000).mkv", "reason": "You have Fallen Angels in seen; this is the controlled, aching Wong anchor.", "link": "https://letterboxd.com/film/in-the-mood-for-love/"}, {"title": "Seven Samurai", "year": "1954", "director": "Akira Kurosawa", "priority": "W2", "poster": "film-collection-posters/seven-samurai-1954-aa352ad5.jpg", "path": "D:\\FILMS\\Akira Kurosawa\\Seven Samurai (1954).mkv", "reason": "The big classical-cinema pillar in your current library.", "link": "https://letterboxd.com/film/seven-samurai/"}, {"title": "8 and a Half", "year": "1963", "director": "Federico Fellini", "priority": "W2", "poster": "film-collection-posters/8-and-a-half-1963-cea5dec4.jpg", "path": "D:\\FILMS\\Federico Fellini\\8 and a Half (1963).mkv", "reason": "The central Fellini title and a key meta-cinema work already sitting in the folder.", "link": "https://letterboxd.com/film/8-half/"}, {"title": "Raging Bull", "year": "1980", "director": "Martin Scorsese", "priority": "W2", "poster": "film-collection-posters/raging-bull-1980-371dab0b.jpg", "path": "D:\\FILMS\\Martin Scorsese\\Raging Bull (1980).mp4", "reason": "Your Scorsese/After Hours/Mean Streets lane needs this watched, not just stored.", "link": "https://letterboxd.com/film/raging-bull/"}, {"title": "Amadeus", "year": "1984", "director": "Milos Forman", "priority": "W2", "poster": "film-collection-posters/amadeus-1984-ba51e65f.jpg", "path": "D:\\FILMS\\Miloš Forman\\Amadeus (1984).mkv", "reason": "A generous, theatrical change of pace without leaving auteur craft behind.", "link": "https://letterboxd.com/film/amadeus/"}, {"title": "The Tree of Life", "year": "2011", "director": "Terrence Malick", "priority": "W2", "poster": "film-collection-posters/the-tree-of-life-2011-e6fd815d.jpg", "path": "D:\\FILMS\\Terrence Malick\\The Tree of Life (2011).mp4", "reason": "Spiritual and cosmic; connects 2001, Under the Skin, and your abstract side.", "link": "https://letterboxd.com/film/the-tree-of-life-2011/"}, {"title": "Stroszek", "year": "1977", "director": "Werner Herzog", "priority": "W2", "poster": "film-collection-posters/stroszek-1977-4cc9dd91.jpg", "path": "D:\\FILMS\\Werner Herzog\\Stroszek (1977).mkv", "reason": "The Herzog fiction pick after the documentaries you have already watched.", "link": "https://letterboxd.com/film/stroszek/"}];
+const storageKey = 'filmCollection.watchNext.v2';
+const grid = document.getElementById('watchGrid');
+function readCards() {
+  return Array.from(grid.querySelectorAll('.watch-card')).map((card, i) => {
+    return {
+      title: card.querySelector('[data-field="title"]')?.textContent.trim() || '',
+      director: card.querySelector('[data-field="director"]')?.textContent.trim() || '',
+      year: card.querySelector('[data-field="year"]')?.textContent.trim() || '',
+      status: card.querySelector('[data-field="status"]')?.value || 'Queue',
+      poster: card.querySelector('img')?.getAttribute('src') || '',
+      reason: card.querySelector('small')?.textContent.trim() || '',
+      priority: card.querySelector('.pill')?.textContent.trim() || 'W2',
+      link: card.querySelector('.poster')?.getAttribute('href') || '#'
+    };
+  });
+}
+function cardHTML(item, index) {
+  const primary = item.priority === 'W1' ? ' is-primary' : '';
+  const poster = item.poster || 'film-collection-posters/persona-1966-fe9752e6.jpg';
+  const link = item.link || '#';
+  return `<article class="watch-card${primary}" data-watch-index="${index}">
+    <a class="poster" href="${link}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="${poster}" alt="${item.title || 'Film'} poster"></a>
+    <div class="watch-body"><div class="pill">${item.priority || 'W2'}</div>
+      <h3 contenteditable="true" data-field="title">${item.title || 'Untitled'}</h3>
+      <p><span contenteditable="true" data-field="director">${item.director || 'Director'}</span> · <span contenteditable="true" data-field="year">${item.year || 'Year'}</span></p>
+      <small>${item.reason || 'Added manually.'}</small>
+      <label class="status-label"><span>Status</span><select data-field="status"><option>Queue</option><option>Watching soon</option><option>Watched</option><option>Hold</option></select></label>
+    </div></article>`;
+}
+function writeCards(items) {
+  grid.innerHTML = items.map(cardHTML).join('');
+  grid.querySelectorAll('.watch-card').forEach((card, i) => {
+    const select = card.querySelector('select');
+    if (items[i]?.status) select.value = items[i].status;
+  });
+}
+function saveCards() { localStorage.setItem(storageKey, JSON.stringify(readCards())); }
+function loadCards() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    if (Array.isArray(saved) && saved.length) writeCards(saved);
+  } catch (e) {}
+}
+grid.addEventListener('input', saveCards);
+grid.addEventListener('change', saveCards);
+document.getElementById('resetWatch').addEventListener('click', () => { localStorage.removeItem(storageKey); writeCards(seedWatch); });
+document.getElementById('addWatch').addEventListener('click', () => {
+  const items = readCards();
+  items.unshift({title:'New title', year:'Year', director:'Director', priority:'W2', poster:'film-collection-posters/persona-1966-fe9752e6.jpg', reason:'Added manually.', status:'Queue', link:'#'});
+  writeCards(items);
+  saveCards();
+});
+loadCards();
+</script>
+</body>
+</html>

@@ -1,0 +1,788 @@
+[
+  {
+    "title": "Pather Panchali",
+    "year": "1955",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\pather-panchali-1955-87da6306.jpg"
+  },
+  {
+    "title": "Aparajito",
+    "year": "1956",
+    "status": "wikipedia:Aparajito",
+    "path": "D:\\FILMS\\film-collection-posters\\aparajito-1956-424ca91f.jpg"
+  },
+  {
+    "title": "Apur Sansar",
+    "year": "1959",
+    "status": "existing-svg after fail: no image on Apur Sansar",
+    "path": "D:\\FILMS\\film-collection-posters\\apur-sansar-1959-52d7c87f.svg"
+  },
+  {
+    "title": "The Music Room",
+    "year": "1958",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\the-music-room-1958-b667bbd6.jpg"
+  },
+  {
+    "title": "The Bad Sleep Well",
+    "year": "1960",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\the-bad-sleep-well-1960-bacbc8b2.jpg"
+  },
+  {
+    "title": "Ugetsu",
+    "year": "1953",
+    "status": "wikipedia:Ugetsu",
+    "path": "D:\\FILMS\\film-collection-posters\\ugetsu-1953-e14174cf.jpg"
+  },
+  {
+    "title": "The Ascent",
+    "year": "1977",
+    "status": "wikipedia:The Ascent (1977 film)",
+    "path": "D:\\FILMS\\film-collection-posters\\the-ascent-1977-50bd1ea9.jpg"
+  },
+  {
+    "title": "The Turin Horse",
+    "year": "2011",
+    "status": "wikipedia:The Turin Horse",
+    "path": "D:\\FILMS\\film-collection-posters\\the-turin-horse-2011-03dca0ee.jpg"
+  },
+  {
+    "title": "Tropical Malady",
+    "year": "2004",
+    "status": "wikipedia:Tropical Malady",
+    "path": "D:\\FILMS\\film-collection-posters\\tropical-malady-2004-78f8d770.jpg"
+  },
+  {
+    "title": "Syndromes and a Century",
+    "year": "2006",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (f061ab2)",
+    "path": "D:\\FILMS\\film-collection-posters\\syndromes-and-a-century-2006-c197b7a7.svg"
+  },
+  {
+    "title": "Platform",
+    "year": "2000",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (f061ab2)",
+    "path": "D:\\FILMS\\film-collection-posters\\platform-2000-550e1c93.svg"
+  },
+  {
+    "title": "The Act of Killing",
+    "year": "2012",
+    "status": "wikipedia:The Act of Killing",
+    "path": "D:\\FILMS\\film-collection-posters\\the-act-of-killing-2012-b8337f38.jpg"
+  },
+  {
+    "title": "The House Is Black",
+    "year": "1963",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\the-house-is-black-1963-814e3590.svg"
+  },
+  {
+    "title": "Daisies",
+    "year": "1966",
+    "status": "wikipedia:Daisies (film)",
+    "path": "D:\\FILMS\\film-collection-posters\\daisies-1966-f8109f3b.jpg"
+  },
+  {
+    "title": "The Cremator",
+    "year": "1969",
+    "status": "wikipedia:The Cremator",
+    "path": "D:\\FILMS\\film-collection-posters\\the-cremator-1969-edc37d22.jpg"
+  },
+  {
+    "title": "Army of Shadows",
+    "year": "1969",
+    "status": "wikipedia:Army of Shadows",
+    "path": "D:\\FILMS\\film-collection-posters\\army-of-shadows-1969-7059206c.jpg"
+  },
+  {
+    "title": "The Conversation",
+    "year": "1974",
+    "status": "wikipedia:The Conversation",
+    "path": "D:\\FILMS\\film-collection-posters\\the-conversation-1974-06f9760b.jpg"
+  },
+  {
+    "title": "Blow Out",
+    "year": "1981",
+    "status": "wikipedia:Blow Out",
+    "path": "D:\\FILMS\\film-collection-posters\\blow-out-1981-83602d7a.jpg"
+  },
+  {
+    "title": "Crash",
+    "year": "1996",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (76af2b0)",
+    "path": "D:\\FILMS\\film-collection-posters\\crash-1996-03fd8675.svg"
+  },
+  {
+    "title": "Suspiria",
+    "year": "1977",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (76af2b0)",
+    "path": "D:\\FILMS\\film-collection-posters\\suspiria-1977-467bced4.svg"
+  },
+  {
+    "title": "Death by Hanging",
+    "year": "1968",
+    "status": "wikipedia:Death by Hanging",
+    "path": "D:\\FILMS\\film-collection-posters\\death-by-hanging-1968-a265bd37.jpg"
+  },
+  {
+    "title": "Black Girl",
+    "year": "1966",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (76af2b0)",
+    "path": "D:\\FILMS\\film-collection-posters\\black-girl-1966-c5856c31.svg"
+  },
+  {
+    "title": "The Man Who Sleeps",
+    "year": "1974",
+    "status": "wikipedia:The Man Who Sleeps",
+    "path": "D:\\FILMS\\film-collection-posters\\the-man-who-sleeps-1974-dfe97598.jpg"
+  },
+  {
+    "title": "My Dinner with Andre",
+    "year": "1981",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\my-dinner-with-andre-1981-dff88289.svg"
+  },
+  {
+    "title": "Nashville",
+    "year": "1975",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\nashville-1975-d3939556.svg"
+  },
+  {
+    "title": "The Fifth Seal",
+    "year": "1976",
+    "status": "existing-svg after fail: no image on The Fifth Seal",
+    "path": "D:\\FILMS\\film-collection-posters\\the-fifth-seal-1976-07a65a18.svg"
+  },
+  {
+    "title": "Hard to Be a God",
+    "year": "2013",
+    "status": "wikipedia:Hard to Be a God (2013 film)",
+    "path": "D:\\FILMS\\film-collection-posters\\hard-to-be-a-god-2013-512c0f9b.jpg"
+  },
+  {
+    "title": "Son of Saul",
+    "year": "2015",
+    "status": "wikipedia:Son of Saul",
+    "path": "D:\\FILMS\\film-collection-posters\\son-of-saul-2015-c8375f2a.jpg"
+  },
+  {
+    "title": "Belladonna of Sadness",
+    "year": "1973",
+    "status": "wikipedia:Belladonna of Sadness",
+    "path": "D:\\FILMS\\film-collection-posters\\belladonna-of-sadness-1973-fab37a98.jpg"
+  },
+  {
+    "title": "Angel's Egg",
+    "year": "1985",
+    "status": "wikipedia:Angel's Egg",
+    "path": "D:\\FILMS\\film-collection-posters\\angel-s-egg-1985-0d556ad2.jpg"
+  },
+  {
+    "title": "Tokyo Story",
+    "year": "1953",
+    "status": "wikipedia:Tokyo Story",
+    "path": "D:\\FILMS\\film-collection-posters\\tokyo-story-1953-880633c4.jpg"
+  },
+  {
+    "title": "Late Spring",
+    "year": "1949",
+    "status": "wikipedia:Late Spring",
+    "path": "D:\\FILMS\\film-collection-posters\\late-spring-1949-8d8fd3bf.jpg"
+  },
+  {
+    "title": "Close-Up",
+    "year": "1990",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\close-up-1990-42bb768d.svg"
+  },
+  {
+    "title": "Where Is the Friend's House?",
+    "year": "1987",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\where-is-the-friend-s-house-1987-c87957f0.svg"
+  },
+  {
+    "title": "Eraserhead",
+    "year": "1977",
+    "status": "wikipedia:Eraserhead",
+    "path": "D:\\FILMS\\film-collection-posters\\eraserhead-1977-fa40ff08.jpg"
+  },
+  {
+    "title": "Oldboy",
+    "year": "2003",
+    "status": "existing-svg after fail: no image on Oldboy",
+    "path": "D:\\FILMS\\film-collection-posters\\oldboy-2003-fc8dfcec.svg"
+  },
+  {
+    "title": "Decision to Leave",
+    "year": "2022",
+    "status": "wikipedia:Decision to Leave",
+    "path": "D:\\FILMS\\film-collection-posters\\decision-to-leave-2022-76ebb478.jpg"
+  },
+  {
+    "title": "Cache",
+    "year": "2005",
+    "status": "wikipedia:Caché (film)",
+    "path": "D:\\FILMS\\film-collection-posters\\cache-2005-f8eb30c0.jpg"
+  },
+  {
+    "title": "Videodrome",
+    "year": "1983",
+    "status": "wikipedia:Videodrome",
+    "path": "D:\\FILMS\\film-collection-posters\\videodrome-1983-3bec21be.jpg"
+  },
+  {
+    "title": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+    "year": "1975",
+    "status": "wikipedia:Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+    "path": "D:\\FILMS\\film-collection-posters\\jeanne-dielman-23-quai-du-commerce-1080-bruxelles-1975-f7eadb89.jpg"
+  },
+  {
+    "title": "Beau Travail",
+    "year": "1999",
+    "status": "wikipedia:Beau Travail",
+    "path": "D:\\FILMS\\film-collection-posters\\beau-travail-1999-aac7a5d8.jpg"
+  },
+  {
+    "title": "Stalker",
+    "year": "1979",
+    "status": "existing-svg after fail: no image on Stalker",
+    "path": "D:\\FILMS\\film-collection-posters\\stalker-1979-79973e9b.svg"
+  },
+  {
+    "title": "Mirror",
+    "year": "1975",
+    "status": "wikipedia:Mirror",
+    "path": "D:\\FILMS\\film-collection-posters\\mirror-1975-00667585.jpg"
+  },
+  {
+    "title": "Yi Yi",
+    "year": "2000",
+    "status": "wikipedia:Yi Yi",
+    "path": "D:\\FILMS\\film-collection-posters\\yi-yi-2000-6bcea245.jpg"
+  },
+  {
+    "title": "A Brighter Summer Day",
+    "year": "1991",
+    "status": "wikipedia:A Brighter Summer Day",
+    "path": "D:\\FILMS\\film-collection-posters\\a-brighter-summer-day-1991-cc6b41a5.jpg"
+  },
+  {
+    "title": "High and Low",
+    "year": "1963",
+    "status": "wikipedia:High and Low (1963 film)",
+    "path": "D:\\FILMS\\film-collection-posters\\high-and-low-1963-0cad6ac6.jpg"
+  },
+  {
+    "title": "Barry Lyndon",
+    "year": "1975",
+    "status": "wikipedia:Barry Lyndon",
+    "path": "D:\\FILMS\\film-collection-posters\\barry-lyndon-1975-4d16b691.jpg"
+  },
+  {
+    "title": "Aguirre, the Wrath of God",
+    "year": "1972",
+    "status": "wikipedia:Aguirre, the Wrath of God",
+    "path": "D:\\FILMS\\film-collection-posters\\aguirre-the-wrath-of-god-1972-3318c961.jpg"
+  },
+  {
+    "title": "Nights of Cabiria",
+    "year": "1957",
+    "status": "wikipedia:Nights of Cabiria",
+    "path": "D:\\FILMS\\film-collection-posters\\nights-of-cabiria-1957-33195569.jpg"
+  },
+  {
+    "title": "Amarcord",
+    "year": "1973",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (76af2b0)",
+    "path": "D:\\FILMS\\film-collection-posters\\amarcord-1973-844a5a0f.svg"
+  },
+  {
+    "title": "Cemetery of Splendor",
+    "year": "2015",
+    "status": "existing-svg after fail: no image on Cemetery of Splendor",
+    "path": "D:\\FILMS\\film-collection-posters\\cemetery-of-splendor-2015-4912c415.svg"
+  },
+  {
+    "title": "Blissfully Yours",
+    "year": "2002",
+    "status": "wikipedia:Blissfully Yours",
+    "path": "D:\\FILMS\\film-collection-posters\\blissfully-yours-2002-e8fcd037.jpg"
+  },
+  {
+    "title": "I Don't Want to Sleep Alone",
+    "year": "2006",
+    "status": "wikipedia:I Don't Want to Sleep Alone",
+    "path": "D:\\FILMS\\film-collection-posters\\i-don-t-want-to-sleep-alone-2006-3f60ee9e.jpg"
+  },
+  {
+    "title": "A Touch of Sin",
+    "year": "2013",
+    "status": "wikipedia:A Touch of Sin",
+    "path": "D:\\FILMS\\film-collection-posters\\a-touch-of-sin-2013-bd8a0be2.jpg"
+  },
+  {
+    "title": "Tie Xi Qu: West of the Tracks",
+    "year": "2002",
+    "status": "wikipedia:Tie Xi Qu: West of the Tracks",
+    "path": "D:\\FILMS\\film-collection-posters\\tie-xi-qu-west-of-the-tracks-2002-8b6aed91.jpg"
+  },
+  {
+    "title": "The Given Word",
+    "year": "1962",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (f061ab2)",
+    "path": "D:\\FILMS\\film-collection-posters\\the-given-word-1962-1bb1d6fe.svg"
+  },
+  {
+    "title": "Investigation of a Citizen Above Suspicion",
+    "year": "1970",
+    "status": "wikipedia:Investigation of a Citizen Above Suspicion",
+    "path": "D:\\FILMS\\film-collection-posters\\investigation-of-a-citizen-above-suspicion-1970-dd2972be.jpg"
+  },
+  {
+    "title": "All About Lily Chou-Chou",
+    "year": "2001",
+    "status": "wikipedia:All About Lily Chou-Chou",
+    "path": "D:\\FILMS\\film-collection-posters\\all-about-lily-chou-chou-2001-08a2b191.jpg"
+  },
+  {
+    "title": "The Wolf House",
+    "year": "2018",
+    "status": "wikipedia:The Wolf House",
+    "path": "D:\\FILMS\\film-collection-posters\\the-wolf-house-2018-71584a7c.jpg"
+  },
+  {
+    "title": "Hedgehog in the Fog",
+    "year": "1975",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (f061ab2)",
+    "path": "D:\\FILMS\\film-collection-posters\\hedgehog-in-the-fog-1975-8555a9d2.svg"
+  },
+  {
+    "title": "Tale of Tales",
+    "year": "1979",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\tale-of-tales-1979-23f78814.svg"
+  },
+  {
+    "title": "As I Was Moving Ahead, Occasionally I Saw Brief Glimpses of Beauty",
+    "year": "2000",
+    "status": "wikipedia:As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+    "path": "D:\\FILMS\\film-collection-posters\\as-i-was-moving-ahead-occasionally-i-saw-brief-glimpses-of-beauty-2000-e4273221.jpg"
+  },
+  {
+    "title": "Punishment Park",
+    "year": "1971",
+    "status": "wikipedia:Punishment Park",
+    "path": "D:\\FILMS\\film-collection-posters\\punishment-park-1971-5f9da957.jpg"
+  },
+  {
+    "title": "Holy Motors",
+    "year": "2012",
+    "status": "wikipedia:Holy Motors",
+    "path": "D:\\FILMS\\film-collection-posters\\holy-motors-2012-a46d6c73.jpg"
+  },
+  {
+    "title": "Bacurau",
+    "year": "2019",
+    "status": "wikipedia:Bacurau",
+    "path": "D:\\FILMS\\film-collection-posters\\bacurau-2019-1461dffc.jpg"
+  },
+  {
+    "title": "A Girl Walks Home Alone at Night",
+    "year": "2014",
+    "status": "wikipedia:A Girl Walks Home Alone at Night",
+    "path": "D:\\FILMS\\film-collection-posters\\a-girl-walks-home-alone-at-night-2014-30c4b7d4.jpg"
+  },
+  {
+    "title": "Meiyazhagan",
+    "year": "2024",
+    "status": "wikipedia:Meiyazhagan",
+    "path": "D:\\FILMS\\film-collection-posters\\meiyazhagan-2024-7a97f5ac.jpg"
+  },
+  {
+    "title": "Chidambaram",
+    "year": "1985",
+    "status": "wikipedia:Chidambaram",
+    "path": "D:\\FILMS\\film-collection-posters\\chidambaram-1985-75335a9a.jpg"
+  },
+  {
+    "title": "Kummatty",
+    "year": "1979",
+    "status": "wikipedia:Kummatty",
+    "path": "D:\\FILMS\\film-collection-posters\\kummatty-1979-716d37bc.jpg"
+  },
+  {
+    "title": "Kanchana Sita",
+    "year": "1978",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\kanchana-sita-1978-33bf9151.svg"
+  },
+  {
+    "title": "The Adversary",
+    "year": "1970",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\the-adversary-1970-c099c4e7.svg"
+  },
+  {
+    "title": "The Big City",
+    "year": "1963",
+    "status": "wikipedia:Mahanagar",
+    "path": "D:\\FILMS\\film-collection-posters\\the-big-city-1963-03e336c1.jpg"
+  },
+  {
+    "title": "The Hero",
+    "year": "1966",
+    "status": "wikipedia:Nayak (1966 film)",
+    "path": "D:\\FILMS\\film-collection-posters\\the-hero-1966-0f647be0.jpg"
+  },
+  {
+    "title": "Cleo from 5 to 7",
+    "year": "1962",
+    "status": "wikipedia:Cléo from 5 to 7",
+    "path": "D:\\FILMS\\film-collection-posters\\cleo-from-5-to-7-1962-f712ca14.jpg"
+  },
+  {
+    "title": "The Gleaners and I",
+    "year": "2000",
+    "status": "wikipedia:The Gleaners and I",
+    "path": "D:\\FILMS\\film-collection-posters\\the-gleaners-and-i-2000-c2378861.jpg"
+  },
+  {
+    "title": "Breathless",
+    "year": "1960",
+    "status": "existing-svg after fail: no image on Breathless",
+    "path": "D:\\FILMS\\film-collection-posters\\breathless-1960-57964ce6.svg"
+  },
+  {
+    "title": "Contempt",
+    "year": "1963",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (f061ab2)",
+    "path": "D:\\FILMS\\film-collection-posters\\contempt-1963-bf124a63.svg"
+  },
+  {
+    "title": "The Discreet Charm of the Bourgeoisie",
+    "year": "1972",
+    "status": "wikipedia:The Discreet Charm of the Bourgeoisie",
+    "path": "D:\\FILMS\\film-collection-posters\\the-discreet-charm-of-the-bourgeoisie-1972-244f47f1.jpg"
+  },
+  {
+    "title": "The Exterminating Angel",
+    "year": "1962",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\the-exterminating-angel-1962-75a989c3.svg"
+  },
+  {
+    "title": "Rebels of the Neon God",
+    "year": "1992",
+    "status": "wikipedia:Rebels of the Neon God",
+    "path": "D:\\FILMS\\film-collection-posters\\rebels-of-the-neon-god-1992-7812f7df.jpg"
+  },
+  {
+    "title": "Vive L'Amour",
+    "year": "1994",
+    "status": "existing-svg after fail: no image on Vive L'Amour",
+    "path": "D:\\FILMS\\film-collection-posters\\vive-l-amour-1994-adfddb5a.svg"
+  },
+  {
+    "title": "Portrait of a Lady on Fire",
+    "year": "2019",
+    "status": "wikipedia:Portrait of a Lady on Fire",
+    "path": "D:\\FILMS\\film-collection-posters\\portrait-of-a-lady-on-fire-2019-b5e30976.jpg"
+  },
+  {
+    "title": "Sansho the Bailiff",
+    "year": "1954",
+    "status": "wikipedia:Sansho the Bailiff",
+    "path": "D:\\FILMS\\film-collection-posters\\sansho-the-bailiff-1954-d0fcbaa1.jpg"
+  },
+  {
+    "title": "8½",
+    "year": "1963",
+    "status": "wikipedia:8½",
+    "path": "D:\\FILMS\\film-collection-posters\\8-1963-9399168e.jpg"
+  },
+  {
+    "title": "A Woman Under the Influence",
+    "year": "1974",
+    "status": "wikipedia:A Woman Under the Influence",
+    "path": "D:\\FILMS\\film-collection-posters\\a-woman-under-the-influence-1974-3cf77e82.jpg"
+  },
+  {
+    "title": "An Elephant Sitting Still",
+    "year": "2018",
+    "status": "wikipedia:An Elephant Sitting Still",
+    "path": "D:\\FILMS\\film-collection-posters\\an-elephant-sitting-still-2018-9be4cfd8.jpg"
+  },
+  {
+    "title": "Cries and Whispers",
+    "year": "1972",
+    "status": "existing-svg after fail: HTTP Error 429: Too many requests (76af2b0)",
+    "path": "D:\\FILMS\\film-collection-posters\\cries-and-whispers-1972-b295899f.svg"
+  },
+  {
+    "title": "Once Upon a Time in Anatolia",
+    "year": "2011",
+    "status": "wikipedia:Once Upon a Time in Anatolia",
+    "path": "D:\\FILMS\\film-collection-posters\\once-upon-a-time-in-anatolia-2011-6e15d869.jpg"
+  },
+  {
+    "title": "Paths of Glory",
+    "year": "1957",
+    "status": "wikipedia:Paths of Glory",
+    "path": "D:\\FILMS\\film-collection-posters\\paths-of-glory-1957-98002d06.jpg"
+  },
+  {
+    "title": "Persona",
+    "year": "1966",
+    "status": "existing-svg after fail: no image on Persona",
+    "path": "D:\\FILMS\\film-collection-posters\\persona-1966-fe9752e6.svg"
+  },
+  {
+    "title": "Raging Bull",
+    "year": "1980",
+    "status": "wikipedia:Raging Bull",
+    "path": "D:\\FILMS\\film-collection-posters\\raging-bull-1980-371dab0b.jpg"
+  },
+  {
+    "title": "Salo, or the 120 Days of Sodom",
+    "year": "1975",
+    "status": "existing-svg after fail: no image on Salo, or the 120 Days of Sodom",
+    "path": "D:\\FILMS\\film-collection-posters\\salo-or-the-120-days-of-sodom-1975-7598f05a.svg"
+  },
+  {
+    "title": "The Tree of Life",
+    "year": "2011",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\the-tree-of-life-2011-e6fd815d.svg"
+  },
+  {
+    "title": "Uncle Boonmee Who Can Recall His Past Lives",
+    "year": "2010",
+    "status": "wikipedia:Uncle Boonmee Who Can Recall His Past Lives",
+    "path": "D:\\FILMS\\film-collection-posters\\uncle-boonmee-who-can-recall-his-past-lives-2010-da2827af.jpg"
+  },
+  {
+    "title": "The Master",
+    "year": "2012",
+    "status": "wikipedia:The Master (2012 film)",
+    "path": "D:\\FILMS\\film-collection-posters\\the-master-2012-1721d517.jpg"
+  },
+  {
+    "title": "There Will Be Blood",
+    "year": "2007",
+    "status": "wikipedia:There Will Be Blood",
+    "path": "D:\\FILMS\\film-collection-posters\\there-will-be-blood-2007-efca509d.jpg"
+  },
+  {
+    "title": "Magnolia",
+    "year": "1999",
+    "status": "wikipedia:Magnolia",
+    "path": "D:\\FILMS\\film-collection-posters\\magnolia-1999-0f26bf98.jpg"
+  },
+  {
+    "title": "Boogie Nights",
+    "year": "1997",
+    "status": "existing-svg after fail: HTTP Error 429: Too Many Requests",
+    "path": "D:\\FILMS\\film-collection-posters\\boogie-nights-1997-95cc1421.svg"
+  },
+  {
+    "title": "Phantom Thread",
+    "year": "2017",
+    "status": "wikipedia:Phantom Thread",
+    "path": "D:\\FILMS\\film-collection-posters\\phantom-thread-2017-f34b1635.jpg"
+  },
+  {
+    "title": "No Country for Old Men",
+    "year": "2007",
+    "status": "wikipedia:No Country for Old Men",
+    "path": "D:\\FILMS\\film-collection-posters\\no-country-for-old-men-2007-c1ac0f2e.jpg"
+  },
+  {
+    "title": "Blood Simple",
+    "year": "1984",
+    "status": "wikipedia:Blood Simple",
+    "path": "D:\\FILMS\\film-collection-posters\\blood-simple-1984-6865ff4c.jpg"
+  },
+  {
+    "title": "The King of Comedy",
+    "year": "1982",
+    "status": "existing-svg after fail: no image on The King of Comedy",
+    "path": "D:\\FILMS\\film-collection-posters\\the-king-of-comedy-1982-e6f64bbf.svg"
+  },
+  {
+    "title": "Bringing Out the Dead",
+    "year": "1999",
+    "status": "wikipedia:Bringing Out the Dead",
+    "path": "D:\\FILMS\\film-collection-posters\\bringing-out-the-dead-1999-7a4eebaf.jpg"
+  },
+  {
+    "title": "Memories of Murder",
+    "year": "2003",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\memories-of-murder-2003-0e662594.jpg"
+  },
+  {
+    "title": "Mother",
+    "year": "2009",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\mother-2009-ddb3fa64.jpg"
+  },
+  {
+    "title": "Incendies",
+    "year": "2010",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\incendies-2010-6ae1baea.jpg"
+  },
+  {
+    "title": "Prisoners",
+    "year": "2013",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\prisoners-2013-41b40d40.jpg"
+  },
+  {
+    "title": "Blade Runner 2049",
+    "year": "2017",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\blade-runner-2049-2017-cf48c920.jpg"
+  },
+  {
+    "title": "Possession",
+    "year": "1981",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\possession-1981-0ff58f82.jpg"
+  },
+  {
+    "title": "The Wailing",
+    "year": "2016",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\the-wailing-2016-78043183.jpg"
+  },
+  {
+    "title": "Audition",
+    "year": "1999",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\audition-1999-334f0f68.jpg"
+  },
+  {
+    "title": "The Exorcist",
+    "year": "1973",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\the-exorcist-1973-82c18ec9.jpg"
+  },
+  {
+    "title": "Brazil",
+    "year": "1985",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\brazil-1985-affb2ebf.jpg"
+  },
+  {
+    "title": "Dog Day Afternoon",
+    "year": "1975",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\dog-day-afternoon-1975-8225783e.jpg"
+  },
+  {
+    "title": "Network",
+    "year": "1976",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\network-1976-a8fefa6d.jpg"
+  },
+  {
+    "title": "Jallikattu",
+    "year": "2019",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\jallikattu-2019-44160bd5.jpg"
+  },
+  {
+    "title": "Super Deluxe",
+    "year": "2019",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\super-deluxe-2019-9885e1e1.jpg"
+  },
+  {
+    "title": "Persona",
+    "year": "1966",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\persona-1966-fe9752e6.jpg"
+  },
+  {
+    "title": "In the Mood for Love",
+    "year": "2000",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\in-the-mood-for-love-2000-a6c34fa7.jpg"
+  },
+  {
+    "title": "Taste Of Cherry",
+    "year": "1997",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\taste-of-cherry-1997-c2a7e6bd.jpg"
+  },
+  {
+    "title": "A Woman Under the Influence",
+    "year": "1974",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\a-woman-under-the-influence-1974-3cf77e82.jpg"
+  },
+  {
+    "title": "The Handmaiden",
+    "year": "2016",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\the-handmaiden-2016-c19504ca.jpg"
+  },
+  {
+    "title": "Secret Sunshine",
+    "year": "2007",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\secret-sunshine-2007-998ece1c.jpg"
+  },
+  {
+    "title": "The White Ribbon",
+    "year": "2009",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\the-white-ribbon-2009-f842a169.jpg"
+  },
+  {
+    "title": "Satantango",
+    "year": "1994",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\satantango-1994-43679bed.jpg"
+  },
+  {
+    "title": "Stroszek",
+    "year": "1977",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\stroszek-1977-4cc9dd91.jpg"
+  },
+  {
+    "title": "The Tree of Life",
+    "year": "2011",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\the-tree-of-life-2011-e6fd815d.jpg"
+  },
+  {
+    "title": "Raging Bull",
+    "year": "1980",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\raging-bull-1980-371dab0b.jpg"
+  },
+  {
+    "title": "8 and a Half",
+    "year": "1963",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\8-and-a-half-1963-cea5dec4.jpg"
+  },
+  {
+    "title": "Seven Samurai",
+    "year": "1954",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\seven-samurai-1954-aa352ad5.jpg"
+  },
+  {
+    "title": "Amadeus",
+    "year": "1984",
+    "status": "exists-real",
+    "path": "D:\\FILMS\\film-collection-posters\\amadeus-1984-ba51e65f.jpg"
+  }
+]
